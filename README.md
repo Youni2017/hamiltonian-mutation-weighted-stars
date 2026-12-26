@@ -1,6 +1,6 @@
 # Verification for Hamiltonian mutation distance on weighted stars
 
-Version 1.0.0
+[Version 1.0.0](https://github.com/Youni2017/hamiltonian-mutation-weighted-stars/releases/tag/v1.0.0) · [Zenodo DOI 10.5281/zenodo.25643451](https://doi.org/10.5281/zenodo.25643451)
 
 Zihan Chen, University of Pennsylvania, Philadelphia, PA, USA
 
@@ -98,4 +98,6 @@ Counts refer to input-word cases or pairs as specified above. Different words ca
 
 ## Citation and licence
 
-Use the version you ran when citing the software. Citation metadata are in [CITATION.cff](CITATION.cff). The code, documentation and recorded data are distributed under the [MIT License](LICENSE).
+Chen, Z. (2026). *Verification code and exact results for Hamiltonian mutation distance on weighted stars* (version 1.0.0). Zenodo. [https://doi.org/10.5281/zenodo.25643451](https://doi.org/10.5281/zenodo.25643451).
+
+Citation metadata are in [CITATION.cff](CITATION.cff). The code, documentation and recorded data are distributed under the [MIT License](LICENSE).
