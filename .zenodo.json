@@ -1,0 +1,22 @@
+{
+  "title": "Verification code and exact results for Hamiltonian mutation distance on weighted stars",
+  "description": "Python programs and exact integer results for Hamiltonian mutation distance on weighted stars. For each orientation on at least seven vertices the constructor gives a shortest mutation word and a directed Hamiltonian cycle valid for every positive integer weight assignment. The package includes small-order breadth-first searches, a comparison of principal coefficients for both signs of the initial exchange matrix, reconstruction checks for surviving initial variables, and tests of the case tables and explicit tours. The README describes the search bounds, inputs and commands. The programs use the Python standard library.",
+  "creators": [
+    {
+      "name": "Chen, Zihan",
+      "affiliation": "University of Pennsylvania"
+    }
+  ],
+  "version": "1.0.0",
+  "access_right": "open",
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": [
+    "quiver mutation",
+    "cluster algebras",
+    "Hamiltonian cycles",
+    "weighted stars",
+    "algebraic combinatorics",
+    "reproducibility"
+  ]
+}

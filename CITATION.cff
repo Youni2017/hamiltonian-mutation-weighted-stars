@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: Please cite this release when using the programs or the recorded results.
+type: software
+title: Verification code and exact results for Hamiltonian mutation distance on weighted stars
+version: 1.0.0
+authors:
+- family-names: Chen
+  given-names: Zihan
+  affiliation: University of Pennsylvania
+license: MIT
+repository-code: https://github.com/Youni2017/hamiltonian-mutation-weighted-stars
+keywords:
+- quiver mutation
+- cluster algebras
+- Hamiltonian cycles
+- weighted stars
+- algebraic combinatorics
+- reproducibility
